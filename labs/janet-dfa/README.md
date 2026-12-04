@@ -44,7 +44,7 @@ Host github.com
 Finally, point `origin` at your fork's SSH address:
 
 ```sh
-git remote set-url origin git@github.com:<your-account>/culs-ti-git-practice.git
+git remote set-url origin git@github.com:TimelyBanana/culs-ti-git-practice.git
 git remote -v
 ```
 
@@ -145,3 +145,7 @@ The starter is deliberately incomplete. When your implementation is ready, predi
 Then temporarily add `(accepts? "10x")` just above the final `print` line and run again. Expect an invalid-input error. Remove the temporary line before committing. Explain why the empty word accepts, and why reaching `:even` partway through an input is insufficient.
 
 Use the same Git loop: edit, inspect, stage, review, commit and push. On GitHub, open your commit and show your partner the completed transition table and the two functions.
+
+
+ANSWER: The empty word accepts because the each loop never runs. The starting state is even, and it ends with even. 
+Reaching `:even` partway does not matter because its the accepting state that matters. The whole input is not complete so the state even can flip again to odd. You are not capable of knowing the final state until the whole input is consumed.
