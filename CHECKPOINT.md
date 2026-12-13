@@ -1,5 +1,6 @@
 # Checkpoint
-ONE BIG CHANGE\n
+ONE BIG CHANGE
+
 Test
 
 Add one line below: a Git command, and the question it answers.
