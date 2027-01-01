@@ -24,17 +24,24 @@ Predict before you run it:
 
 | Input | Mealy output |
 | --- | --- |
-| `""` | ? |
-| `"101"` | ? |
-| `"1011"` | ? |
+| `""` | "" |
+| `"101"` | "OOE" |
+| `"1011"` | "OOEO" |
 
 How long is the output for an input of length n?
+It's just n.
 
 ## 2. Moore parity
 
 Use today's Moore convention: emit the start state's symbol before reading anything, then the symbol of each state you enter.
 
 Complete `moore-parity`. What does it return for `""`, and for `"101"`? How long is its output for an input of length n?
+
+| Input | Moore output |
+| --- | --- |
+| `""` | "E" |
+| `"101"` | "EOOE" |
+| `"1011"` | "EOOEO" |
 
 ## 3. One table, any Mealy machine
 
@@ -51,6 +58,8 @@ A general Mealy machine keeps both answers in each cell of its table, as `[next-
 Complete `run-mealy`, which runs any such machine on an input. A missing cell is invalid input: raise `"Expected 0 or 1"`, as `step` does.
 
 What should the copier return for `""`? For `"0110"`?
+""
+0110
 
 ## 4. Parity as a table
 
