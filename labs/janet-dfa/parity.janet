@@ -10,16 +10,17 @@
   (def next-state (get (get transitions state) byte))
   (if (= next-state nil)
     (error "Invalid input byte or incomplete transition table")
-    next-state))
+    next-state)
+  )
 
-(defn final-state [input]
+(defn final-state [inputA]
   (var state start)
-  (each byte input
+  (each byte inputA
     (set state (step state byte)))
   state)
 
-(defn accepts? [input]
-  (= (final-state input) :even))
+(defn accepts? [inputB]
+  (= (final-state inputB) :even))
 
 (assert (= true (accepts? "")) "empty input")
 (assert (= true (accepts? "0")) "zero preserves even")
@@ -27,3 +28,4 @@
 (assert (= true (accepts? "101")) "two ones")
 (assert (= false (accepts? "1011")) "three ones")
 (print "All five DFA checks passed.")
+
